@@ -1,0 +1,4 @@
+URL: https://yersultank.ifree.page/
+Commit: v1.0
+Test credentials: not required
+Known limitations: Language and theme reset on reload; no backend or contact form.

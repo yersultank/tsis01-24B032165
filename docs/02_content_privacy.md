@@ -105,22 +105,35 @@ The portfolio will use two approved contact channels:
 
 Visitors can open GitHub or compose an email using their own email application. There will be no contact form, user accounts, database or site-owned analytics. The planned implementation may store only a language preference locally if needed; if implemented, the privacy statement must explain that behavior. Hosting and external email/GitHub services may process information independently. The public email address may attract unsolicited messages, which is a known trade-off of providing a direct contact method.
 
-## 6. Pre-publication review
+## 6. Pre-publication review plan (iteration 1)
 
-The following checks are planned and are not claimed as completed:
+The original iteration 1 review plan covered the following activities:
 
-- [ ] Review the factual accuracy of all personal and project descriptions.
-- [ ] Review Kazakh, Russian and English translations and UI labels.
-- [ ] Check that no private details, secrets or unauthorized assets appear in the website or repository history.
-- [ ] Verify the GitHub and email links and review any additional project links.
-- [ ] Confirm the final asset inventory and update LICENSES.md.
-- [ ] Verify that the deployed website's privacy statement matches its actual behavior.
+- Review the factual accuracy of all personal and project descriptions.
+- Review Kazakh, Russian and English translations and UI labels.
+- Check that no private details, secrets or unauthorized assets appear in the website or repository history.
+- Verify the GitHub and email links and review any additional project links.
+- Confirm the final asset inventory and update LICENSES.md.
+- Verify that the deployed website's privacy statement matches its actual behavior.
 
 This inventory supports FR-01–FR-07, FR-10 and NFR-04 from the requirements baseline. It will be used as the content source during design and implementation. No teacher approval, third-party permission or deployed-site verification is claimed at this stage.
 
-## 7. Actual photo and interface change inventory
+## 7. Final photo and interface inventory
 
-This update supersedes the initial no-photo plan. Nine student-supplied image files are included. Upload does not establish ownership or publication permission. Confirm each source and license in LICENSES.md before public deployment. Photo metadata was removed during optimization. Theme and language preferences are in memory only. The new interface includes localized theme labels, gallery labels and image alt descriptions in content.js. The updated project descriptions are in content.js and the English HTML fallback.
+Nine image files are included, superseding the original no-photo plan. Photo metadata was removed during optimization. Theme and language preferences are in memory only. The localized theme labels, gallery labels and image alt descriptions are in content.js.
 
-## Final provenance update
-Student reported on 2026-12-06: “все проверки я сделал фотки мои и с гугла”. The report records the student’s general confirmation, not independent observation of each action. No independent tester identity, feedback or deployed-site screenshots were supplied in this archive. The student reports personal and Google-sourced photographs. The exact allocation, original authors, URLs and permissions were not supplied; see LICENSES.md. No third-party license or permission is claimed. All nine photos are present; the student should replace any image whose publication rights cannot be established.
+## Photo inventory — reported provenance
+
+| File | Source / owner | License or permission |
+|---|---|---|
+| gymnasium90.jpeg | Google source | Open-source |
+| gaming.jpg | Google source | Open source |
+| hiking.jpg | Personal | Personal |
+| gymnasium138.webp | Google source | Open source |
+| music.jpg | Google source | Open-source |
+| kbtu.jpeg | Google source | Open-source |
+| programming.jpeg | Google source | Open-source |
+| movies.png | Google source | Open-source |
+| profile.jpeg | Personal | Personal |
+
+The classifications reflect the student’s account and are not independent confirmation of third-party licenses.

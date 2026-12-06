@@ -1,0 +1,3 @@
+Repository: https://github.com/yersultank/tsis01-24B032165
+Vibe platform: ChatGPT
+Vibe platform project: No separate public project link supplied; AI exchanges are in ai/.

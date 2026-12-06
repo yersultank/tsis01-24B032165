@@ -1,10 +1,10 @@
 # Task 6 — Testing, security and quality improvement
 
-## Executed checks and traceability
-The original 14 static checks were recorded in evidence/static-checks.txt. The final archive audit repeated structural, image decoding and JavaScript checks; results are in evidence/final-audit.txt. The translation fallback unit tests passed. The register tests.csv contains 38 PASS records, including all 17 acceptance criteria. Manual results are student-reported, not independent assistant browser measurements. The student confirmed all remaining checks on 6 December 2026. T-37 and T-38 lack detailed independent-user feedback and hosted-site screenshots respectively. T-36 includes a limited common-credential-pattern scan of the supplied text Git history.
+## Test results and traceability
+The test register contains 38 student-reported or tool-verified PASS records, covering all 17 acceptance criteria. The 14 original static checks and repeated structural and JavaScript checks are documented in evidence/static-checks.txt and evidence/final-audit.txt. The two isolated translation-fallback tests passed. The limited text Git history scan found no common credential-pattern matches; this is not a comprehensive security audit.
 
-## Evidence and limitations
-Existing local screenshots are linked in the test register where relevant. The two Lighthouse screenshots are named by observed performance score, not by unverified device mode. No individual keyboard or hosted-site screenshot was supplied. See evidence/manual-test-confirmation.md for the reporting basis. Local browser execution and live URL resolution were blocked in the assistant environment. A PASS based on student reporting is not a substitute for required evidence.
+## Manual and hosted verification
+The student confirmed that the tests worked as expected on 6 December 2026. Local screenshots document language switching, responsive layout, gallery, themes and Lighthouse results. The deployment screenshots document the public desktop website in all three languages and the corrected hosting file structure. T-37 remains a student-reported pass without separate tester feedback; T-38 is a student-reported pass. Lighthouse screenshots are identified by their observed scores rather than unverified device modes.
 
 ## Quality improvements
-Formatted source, removed duplicate project descriptions, synchronized translations, repaired image paths, optimized image sizes, added secure external link attributes and corrected missing-translation fallback. No forms, authentication or database are in scope. Source history provides a backup. Image publication rights remain unresolved for Google-sourced images.
+Formatted source, removed duplicated project descriptions, synchronized translations, repaired image paths, optimized images, secured external links and corrected the missing-translation fallback. The site has no forms, authentication or database. Git provides a source backup. Photo classifications are recorded as reported in LICENSES.md.

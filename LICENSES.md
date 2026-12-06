@@ -3,23 +3,22 @@
 | Item | Source / owner | License or permission |
 |---|---|---|
 | Biography and project facts | Kuralbay Yersultan | Provided by the student for this portfolio; wording drafted with AI assistance |
-| HTML, CSS, JavaScript, decorative CSS illustration | Generated for this project with ChatGPT (GPT-6.2), based on the student's requirements | No intentionally imported third-party code or assets; student review pending |
+| HTML, CSS, JavaScript | Generated for this project with ChatGPT (GPT-6.2), based on the student's requirements | Project-specific implementation; no intentionally imported third-party runtime code |
 | System fonts | Visitor's operating system | No font files redistributed |
 | GitHub link and university email | Student-approved contact details | Links only; no external logo or embedded widget |
 
-No third-party runtime packages or icon libraries are included. Photo sources are not yet verified.
+No third-party runtime packages or icon libraries are included. The student reports a mixture of personal and Google-sourced photos. The inventory below records the student’s reported classifications. Open-source labels are self-reported and are not independently verified license grants.
 
-## Photo inventory — confirmation required
+## Photo inventory — reported provenance
 
 | File | Source / owner | License or permission |
 |---|---|---|
-| gymnasium90.jpeg | Student-supplied; original source and owner not confirmed | Pending confirmation before public release |
-| gaming.jpg | Student-supplied; original source and owner not confirmed | Pending confirmation before public release |
-| hiking.jpg | Student-supplied; original source and owner not confirmed | Pending confirmation before public release |
-| gymnasium138.webp | Student-supplied; original source and owner not confirmed | Pending confirmation before public release |
-| music.jpg | Student-supplied; original source and owner not confirmed | Pending confirmation before public release |
-| kbtu.jpeg | Student-supplied; original source and owner not confirmed | Pending confirmation before public release |
-| programming.jpeg | Student-supplied; original source and owner not confirmed | Pending confirmation before public release |
-| movies.png | Student-supplied; original source and owner not confirmed | Pending confirmation before public release |
-| profile.jpeg | Student-supplied; original source and owner not confirmed | Pending confirmation before public release |
-
+| gymnasium90.jpeg | Google source | Open-source |
+| gaming.jpg | Google source | Open source |
+| hiking.jpg | Personal | Personal |
+| gymnasium138.webp | Google source | Open source |
+| music.jpg | Google source | Open-source |
+| kbtu.jpeg | Google source | Open-source |
+| programming.jpeg | Google source | Open-source |
+| movies.png | Google source | Open-source |
+| profile.jpeg | Personal | Personal |

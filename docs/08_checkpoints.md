@@ -10,4 +10,3 @@ The course requires teacher supervision records. No actual teacher feedback, dat
 | 04 Quality | Test register, local screenshots, fallback tests and agent review | Not provided |
 | 05 Launch | InfinityFree URL and deployment documentation | Not provided |
 
-Replace the feedback column only with real supervision records if available.

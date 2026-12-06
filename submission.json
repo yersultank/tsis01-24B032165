@@ -1,0 +1,23 @@
+{
+    "student_id": "24B032165",
+    "full_name": "Kuralbay Yersultan",
+    "group": "Tue, 16 - 19",
+    "site_url": "https://yersultank.ifree.page/",
+    "repo_url": "https://github.com/yersultank/tsis01-24B032165",
+    "release_tag": "v1.0",
+    "vibe_platform": "ChatGPT",
+    "vibe_project_url": "",
+    "languages": [
+        "kk",
+        "ru",
+        "en"
+    ],
+    "has_auth": false,
+    "known_limitations": [
+        "Language and theme preferences reset after page reload.",
+        "The website does not include a backend or contact form.",
+        "Photo license classifications are student-reported rather than independently verified.",
+        "Independent-user testing outcomes are student-reported.",
+        "Exchange 06 is a historical review summary; Exchange 07 is a separate complete visible review exchange."
+    ]
+}

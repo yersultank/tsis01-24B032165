@@ -12,7 +12,7 @@ Initial website implementation
 поехали
 
 ## Complete response
-Visible textual response transcribed; archive card and progress widget represented in text. Verify against the original conversation before submission.
+Visible textual response transcribed; archive card and progress widget represented in text.
 
 ## Task 4 — Vibe-coded Implementation
 

@@ -1,0 +1,29 @@
+@startuml
+skinparam componentStyle uml2
+actor Visitor
+node "InfinityFree" {
+  component "Static file hosting" as Host
+}
+node "Visitor browser" {
+  component "Page structure\nindex.html" as HTML
+  component "Presentation\nstyles.css" as CSS
+  component "Interaction controller\nscript.js" as JS
+  component "Local photos\nsrc/images" as Photos
+  component "Translation dictionary\ncontent.js" as Content
+}
+cloud "GitHub" as GH
+cloud "Email client / provider" as Mail
+Visitor --> HTML : Read and interact
+HTML ..> Host : HTTPS static files
+HTML ..> Photos : Loads images
+HTML ..> CSS : Applies styles
+HTML ..> JS : Loads script / events
+HTML ..> Content : Loads dictionary
+JS ..> Content : Reads validated translations
+JS --> HTML : Updates DOM, theme, gallery and metadata
+HTML --> GH : Optional external link
+HTML --> Mail : Optional mailto action
+note bottom of Host
+No application backend or database.
+end note
+@enduml

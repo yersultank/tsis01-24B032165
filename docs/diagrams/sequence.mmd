@@ -1,0 +1,25 @@
+sequenceDiagram
+    actor V as Visitor
+    participant H as InfinityFree static host
+    participant B as Browser / HTML DOM
+    participant C as JavaScript controller
+    participant D as Translation dictionary
+    V->>B: Open portfolio URL
+    B->>H: GET index.html, styles.css, content.js, script.js (HTTPS)
+    H-->>B: Static files
+    B-->>V: Render initial English portfolio
+    V->>B: Select KK, RU or EN
+    B->>C: Language button event
+    C->>D: Validate language and required translation keys
+    alt Complete valid dictionary
+        D-->>C: Localized strings
+        C->>B: Update text, title, metadata, lang and ARIA state
+        B-->>V: Display selected language in current section
+    else Invalid or incomplete dictionary
+        D-->>C: Validation failure
+        C->>B: Keep previous language and show localized status
+        B-->>V: Existing content remains usable
+    end
+    V->>B: Select Projects navigation link
+    B->>B: Navigate to #projects; close mobile menu if open
+    B-->>V: Display projects in selected language

@@ -1,0 +1,16 @@
+Static checks — 2026-12-06
+S-01 PASS: Eight required section markers
+S-02 PASS: Three language controls and mobile menu marker
+S-03 PASS: All 60 required translation keys in each dictionary
+S-04 PASS: English content paragraphs match dictionary
+S-05 PASS: All local image paths exist and files decode
+S-06 PASS: Nine images have nonempty alt text
+S-07 PASS: All internal anchors resolve
+S-08 PASS: GitHub target and safe rel
+S-09 PASS: Approved email link
+S-10 PASS: UTF-8, viewport, language and title
+S-11 PASS: No forms or insecure HTTP references in HTML
+S-12 PASS: script.js syntax
+S-13 PASS: content.js syntax
+S-14 PASS: Local CSS and JS references exist
+Browser attempts: Chromium denied local HTTP and file navigation (ERR_BLOCKED_BY_ADMINISTRATOR). No browser test outcomes claimed.

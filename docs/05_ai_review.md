@@ -26,3 +26,6 @@ Decisions R-01–R-03 are supported by prior student requests and actual source 
 ## Verification and outstanding work
 
 Node syntax validation and two isolated missing-translation tests passed. See docs/evidence/agent-review-checks.txt. After copying the patch, retest language switching, theme switching and missing translation behavior in a disposable copy. Confirm photo provenance, check Git history for secrets, and verify the public HTTPS site. Commit identifiers are intentionally not invented. Record the actual commit after integration. The full AI transcript should be checked against the original conversation before submission.
+
+## Final archive review (6 December 2026)
+The supplied archive contains the integrated fallback patch at HEAD 8b3611b; the two isolated fallback tests were rerun successfully. The student reports all checks passed. The static history pattern scan found no common credential matches, but does not establish comprehensive secret removal or photo rights. Live access was unavailable. R-05 remains the reviewing agent’s documented scope decision; no separate student rejection is invented.

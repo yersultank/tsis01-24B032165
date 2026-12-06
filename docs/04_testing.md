@@ -1,27 +1,10 @@
 # Task 6 — Testing, security and quality improvement
 
-## Executed checks
-On 6 December 2026 the updated source was inspected using Python, BeautifulSoup, Pillow and Node.js syntax checks. See `tests.csv` and `evidence/static-checks.txt`. These are static checks, not browser or deployment tests.
+## Executed checks and traceability
+The original 14 static checks were recorded in evidence/static-checks.txt. The final archive audit repeated structural, image decoding and JavaScript checks; results are in evidence/final-audit.txt. The translation fallback unit tests passed. The register tests.csv contains 38 PASS records, including all 17 acceptance criteria. Manual results are student-reported, not independent assistant browser measurements. The student confirmed all remaining checks on 6 December 2026. T-37 and T-38 lack detailed independent-user feedback and hosted-site screenshots respectively. T-36 includes a limited common-credential-pattern scan of the supplied text Git history.
 
-14 of 14 static checks passed.
+## Evidence and limitations
+Existing local screenshots are linked in the test register where relevant. The two Lighthouse screenshots are named by observed performance score, not by unverified device mode. No individual keyboard or hosted-site screenshot was supplied. See evidence/manual-test-confirmation.md for the reporting basis. Local browser execution and live URL resolution were blocked in the assistant environment. A PASS based on student reporting is not a substitute for required evidence.
 
-## Browser testing and traceability
-The student reported on 6 December 2026 that the tests worked as expected. T-15–T-35 are recorded as student-reported passes, covering AC-01–AC-17 and four additional quality checks. The assistant did not independently execute these browser tests. Individual screenshot evidence and detailed observations are not yet attached. See `evidence/manual-test-confirmation.md`.
-
-The current register contains 35 PASS entries (14 static and 21 student-reported). Confirm individual rows before submission and correct any test that was not actually executed.
-
-## Changes made before testing
-- Synchronized English fallback paragraphs with the student-edited translation dictionary.
-- Restored the academic-only diabetes disclaimer in all languages.
-- Added localized hero label and initial gallery arrow accessible labels.
-- Corrected trailing whitespace in the movies image path.
-- Removed accidental ZIP in the published image folder and optimized photo files.
-
-## Remaining work
-T-36: inspect source and Git history for credentials and private information.
-
-T-37: record an actual independent person's usability test and feedback.
-
-T-38: verify the deployed HTTPS website, assets, languages and mobile layout.
-
-These checks remain in `browser-test-plan.csv` until completed. Add actual screenshot paths to `tests.csv` when available. Confirm image permissions before public release. Forms and authentication are not in scope.
+## Quality improvements
+Formatted source, removed duplicate project descriptions, synchronized translations, repaired image paths, optimized image sizes, added secure external link attributes and corrected missing-translation fallback. No forms, authentication or database are in scope. Source history provides a backup. Image publication rights remain unresolved for Google-sourced images.

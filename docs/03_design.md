@@ -1,7 +1,7 @@
 # Task 3 — Software Design and UML Models
 
 **Project:** Personal Portfolio Website of Kuralbay Yersultan  
-**Status:** Proposed design before implementation; teacher approval and implementation verification are not yet recorded.
+**Status:** Historical baseline followed by implemented iteration 2 revision. No teacher approval is claimed.
 
 ## Sitemap and wireframes
 
@@ -84,4 +84,4 @@ Review the sitemap against FR-01–FR-08, language sequence against FR-09–FR-1
 
 The student requested the removal of the KY mark and decorative illustration. A portrait replaces the illustration, three education photos are arranged in a row, and a five-photo interest gallery uses native horizontal scrolling, scroll snap and previous/next buttons. CSS custom properties provide light and dark themes; JavaScript maintains the theme in memory and updates the localized button label. GitHub opens in a new tab with noopener noreferrer. These revisions supersede the initial single-theme/no-photo plan. Images are local assets under src/images. The design trade-off is increased asset weight and copyright review in exchange for a more personal portfolio; images are resized and metadata removed. Theme choice resets on reload.
 
-The original wireframe SVGs are retained as historical design artifacts; a revised wireframe is still needed to match the final appearance.
+The original wireframes are retained under historical filenames. The revised desktop and mobile wireframes illustrate the implemented portrait, education cards, theme switch and interest gallery.

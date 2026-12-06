@@ -121,3 +121,6 @@ This inventory supports FR-01–FR-07, FR-10 and NFR-04 from the requirements ba
 ## 7. Actual photo and interface change inventory
 
 This update supersedes the initial no-photo plan. Nine student-supplied image files are included. Upload does not establish ownership or publication permission. Confirm each source and license in LICENSES.md before public deployment. Photo metadata was removed during optimization. Theme and language preferences are in memory only. The new interface includes localized theme labels, gallery labels and image alt descriptions in content.js. The updated project descriptions are in content.js and the English HTML fallback.
+
+## Final provenance update
+Student reported on 2026-12-06: “все проверки я сделал фотки мои и с гугла”. The report records the student’s general confirmation, not independent observation of each action. No independent tester identity, feedback or deployed-site screenshots were supplied in this archive. The student reports personal and Google-sourced photographs. The exact allocation, original authors, URLs and permissions were not supplied; see LICENSES.md. No third-party license or permission is claimed. All nine photos are present; the student should replace any image whose publication rights cannot be established.

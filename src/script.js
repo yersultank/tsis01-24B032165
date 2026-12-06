@@ -27,7 +27,7 @@ function switchLanguage(lang) {
 
     if (!dictionary || !keys.every(key => typeof dictionary[key] === 'string' && dictionary[key].trim())) {
         status.textContent = typeof translations !== 'undefined'
-            ? translations[current].error
+            ? (translations[current]?.error || 'Language could not be changed.')
             : 'Language could not be changed.';
         return;
     }
@@ -106,7 +106,9 @@ const themeButton = document.querySelector('.theme-toggle');
 let lightTheme = false;
 
 function updateThemeButton() {
-    themeButton.textContent = translations[current][lightTheme ? 'darkTheme' : 'lightTheme'];
+    const key = lightTheme ? 'darkTheme' : 'lightTheme';
+    const dictionary = typeof translations !== 'undefined' ? translations[current] : null;
+    themeButton.textContent = dictionary?.[key] || (lightTheme ? 'Dark theme' : 'Light theme');
     themeButton.setAttribute('aria-pressed', String(lightTheme));
 }
 

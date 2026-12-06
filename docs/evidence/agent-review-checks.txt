@@ -1,0 +1,8 @@
+Date: 2026-12-06
+Source: TSIS_SE_reviewed.zip, src/script.js and related files.
+Original script SHA-256: ec1c684c577d3f932f0d58fd29d6f495149030628f69182283f4a36cbce9eb4b
+Revised script SHA-256: a677561a5635d5a196701463c3399ebf7b8dc265bdf6647ab8187b900372a999
+PASS: node --check src/script.js
+PASS: theme toggle and language error fallback with missing translations object
+PASS: theme toggle and language error fallback with missing dictionary keys
+These are isolated JavaScript checks with DOM doubles, not browser or deployment tests.

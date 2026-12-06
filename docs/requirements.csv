@@ -1,0 +1,53 @@
+id,type,parent,text,priority,iteration
+FR-01,FR,,"Display a short introduction with the owner’s full name, university and field of study.",high,1
+FR-02,FR,,Present education at KBTU and previous schools in chronological order.,high,1
+FR-03,FR,,Present selected subjects and technical skills with accurate descriptions.,high,1
+FR-04,FR,,Present hobbies and verified extracurricular activities or achievements without fabricated claims.,high,1
+FR-05,FR,,"Display academic projects and evidence of technical skills, including machine learning projects.",high,1
+FR-06,FR,,Describe future career plans in machine learning engineering and data science.,high,1
+FR-07,FR,,Provide working GitHub and email contact links and a short privacy statement.,high,1
+FR-08,FR,,Provide anchor navigation to all main content sections.,high,1
+FR-09,FR,,"Allow visitors to switch between Kazakh, Russian and English using language controls.",high,2
+FR-10,FR,,"Translate all essential content, navigation, buttons and page title consistently.",high,2
+NFR-01,NFR,,"The layout must be responsive on desktop and mobile, with no horizontal scrolling at 375 px.",high,2
+NFR-02,NFR,,Navigation and language controls must be clearly labelled and easy to locate.,high,1
+NFR-03,NFR,,"Use semantic HTML, keyboard-accessible controls, visible focus, sufficient contrast and alt text for every image.",high,2
+NFR-04,NFR,,Publish only approved personal information; do not collect visitor data through site-owned forms or tracking.,high,1
+NFR-05,NFR,,"Serve the deployed website over HTTPS without exposed credentials, insecure assets or broken essential links.",high,2
+NFR-06,NFR,,Keep the site lightweight by avoiding unnecessary packages and oversized assets.,medium,2
+NFR-07,NFR,,"Separate content, styling and behavior where practical; use clear file names and reusable code.",medium,1
+NFR-08,NFR,,"Use UTF-8, a viewport meta tag, a meaningful page title and an HTML lang attribute matching the selected language.",high,2
+NFR-09,NFR,,Support current Chrome and Edge browsers for essential navigation and language switching.,medium,2
+US-01,US,FR-01,"As a visitor, I want to understand who the website owner is so that I can identify his academic background.",high,1
+AC-01,AC,US-01,"Given the home page, When I open it, Then the introduction displays the owner’s name, KBTU and Information Systems.",high,1
+US-02,US,FR-02,"As a recruiter, I want to see the student’s education so that I can understand his academic background.",high,1
+AC-02,AC,US-02,"Given the education section, When I read it, Then I can see KBTU, the major and both previous schools.",high,1
+US-03,US,FR-03,"As a recruiter, I want to review technical skills and learning experience so that I can assess the student’s background.",high,1
+AC-03,AC,US-03,"Given the subjects section, When I open it, Then I can see selected technologies and accurate learning descriptions.",high,1
+US-04,US,FR-04,"As a visitor, I want to learn about the student’s interests so that I can understand his personality.",high,1
+AC-04,AC,US-04,"Given the activities section, When I read it, Then confirmed hobbies are displayed without unsupported achievements.",high,1
+US-05,US,FR-05,"As a recruiter, I want to review academic projects so that I can understand the student’s practical experience.",high,1
+AC-05,AC,US-05,"Given the projects section, When I open it, Then I can find descriptions of Python, web development and machine learning projects.",high,1
+AC-06,AC,US-05,"Given the projects section, When I read the ML projects, Then classification, diabetes prediction and Docker experience are described as academic or learning work.",high,1
+US-06,US,FR-06,"As a visitor, I want to see career plans so that I can understand the student’s professional interests.",high,1
+AC-07,AC,US-06,"Given the plans section, When I read it, Then machine learning engineering and data science are presented as career interests.",high,1
+US-07,US,FR-07,"As a recruiter, I want safe contact options so that I can contact the student or view his repositories.",high,1
+AC-08,AC,US-07,"Given the contact section, When I follow the GitHub link, Then the approved GitHub profile opens in a new tab with noopener noreferrer.",high,1
+AC-09,AC,US-07,"Given the contact section, When I activate the email link, Then the mailto link uses the approved university email address.",high,1
+AC-10,AC,US-07,"Given the privacy section, When I read it, Then I can understand the absence of site-owned registration and data collection forms.",high,1
+US-08,US,FR-08,"As a visitor, I want clear navigation so that I can reach any section quickly.",high,1
+AC-11,AC,US-08,"Given the navigation menu, When I select a section link, Then the corresponding section is reached.",high,1
+US-09,US,FR-09,"As a multilingual visitor, I want to choose my preferred language so that I can understand the portfolio.",high,2
+AC-12,AC,US-09,"Given the home page, When I select Kazakh, Russian or English in turn, Then the corresponding content and controls appear in that language and the HTML lang attribute matches.",high,2
+AC-13,AC,US-09,"Given a mobile viewport of 375 px, When I use navigation and language controls, Then the content remains usable without horizontal scrolling.",high,2
+US-10,US,FR-10,"As a multilingual visitor, I want consistent translations so that I receive the same information in each language.",high,2
+AC-14,AC,US-10,"Given each of the three language versions, When I inspect the sections, navigation and page title, Then essential information is complete and consistently translated.",high,2
+FR-11,FR,,Provide a portrait and three education photographs.,medium,2
+FR-12,FR,,Allow switching between dark and light themes.,medium,2
+FR-13,FR,,Provide a horizontally scrollable interest photo gallery with previous and next controls.,medium,2
+US-11,US,FR-11,"As a visitor, I want to see the student and educational institutions.",medium,2
+AC-15,AC,US-11,"Given the intro and education sections, When I load the page, Then the portrait and three education images load with alt text.",medium,2
+US-12,US,FR-12,"As a visitor, I want to select a comfortable color theme.",medium,2
+AC-16,AC,US-12,"Given the theme button, When I activate it twice, Then light and dark themes are applied in turn and the button label follows the selected language.",medium,2
+US-13,US,FR-13,"As a visitor, I want to browse interest photos.",medium,2
+AC-17,AC,US-13,"Given the interest gallery at 375 px, When I activate next and previous, Then the gallery scrolls forward and back without page overflow.",medium,2

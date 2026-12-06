@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <meta name="description" content="Portfolio of a KBTU Information Systems student.">
+        <title>Kuralbay Yersultan — Portfolio</title>
+        <link rel="stylesheet" href="styles.css">
+        <script defer="" src="content.js"></script>
+        <script defer="" src="script.js"></script>
+    </head>
+    <body>
+        <a class="skip" href="#main" data-i18n="skip">Skip to content</a>
+        <header>
+            <div class="header-inner">
+                <div class="languages" role="group" aria-label="Language selection" data-label="language">
+                    <button type="button" data-testid="lang-kk" data-lang="kk" aria-pressed="false">Қазақша</button>
+                    <button type="button" data-testid="lang-ru" data-lang="ru" aria-pressed="false">Русский</button>
+                    <button type="button" data-testid="lang-en" data-lang="en" aria-pressed="true">English</button>
+                </div>
+                <button class="theme-toggle" type="button" aria-pressed="false" data-label="theme" data-i18n="lightTheme">Light theme</button>
+                <button class="menu" type="button" data-testid="menu" aria-controls="navigation" aria-expanded="false" data-i18n="menu" hidden="">Menu</button>
+                <nav id="navigation" aria-label="Main navigation" data-label="nav">
+                    <a href="#intro" data-i18n="intro">Home</a>
+                    <a href="#education" data-i18n="education">Education</a>
+                    <a href="#subjects" data-i18n="subjects">Skills and subjects</a>
+                    <a href="#activities" data-i18n="activities">Interests</a>
+                    <a href="#projects" data-i18n="projects">Projects</a>
+                    <a href="#plans" data-i18n="plans">Future plans</a>
+                    <a href="#contact" data-i18n="contact">Contact</a>
+                    <a href="#privacy" data-i18n="privacy">Privacy</a>
+                </nav>
+            </div>
+        </header>
+        <main id="main" tabindex="-1">
+            <section id="intro" data-section="intro" class="hero">
+                <div>
+                    <p class="eyebrow" data-i18n="eyebrow">ML / DATA SCIENCE</p>
+                    <h1>Kuralbay<br/>Yersultan<span class="dot">.</span></h1>
+                    <p data-i18n="C-01">I am a third-year Information Systems student at Kazakhstan-British Technical University (KBTU). I am interested in programming, machine learning and data science.</p>
+                    <a class="primary" href="#projects" data-i18n="cta">View projects</a>
+                </div>
+                <figure class="portrait">
+                    <img src="images/profile.jpeg" alt="Kuralbay Yersultan portrait" data-alt="portraitAlt" width="600" height="720">
+                </figure>
+            </section>
+            <section id="education" data-section="education">
+                <div class="section-heading">
+                    <h2 data-i18n="education">Education</h2>
+                </div>
+                <p data-i18n="C-02">I studied at Gymnasium No. 138 in Almaty and later graduated from Gymnasium No. 90 in Shymkent. I am currently studying Information Systems at KBTU.</p>
+                <div class="education-photos">
+                    <figure>
+                        <img src="images/gymnasium138.webp" alt="Gymnasium No. 138 in Almaty" data-alt="school1" width="800" height="500" loading="lazy">
+                        <figcaption data-i18n="school1">Gymnasium No. 138 · Almaty</figcaption>
+                    </figure>
+                    <figure>
+                        <img src="images/gymnasium90.jpeg" alt="Gymnasium No. 90 in Shymkent" data-alt="school2" width="800" height="500" loading="lazy">
+                        <figcaption data-i18n="school2">Gymnasium No. 90 · Shymkent</figcaption>
+                    </figure>
+                    <figure>
+                        <img src="images/kbtu.jpeg" alt="KBTU" data-alt="school3" width="800" height="500" loading="lazy">
+                        <figcaption data-i18n="school3">KBTU · Information Systems</figcaption>
+                    </figure>
+                </div>
+            </section>
+            <section id="subjects" data-section="subjects">
+                <div class="section-heading">
+                    <h2 data-i18n="subjects">Skills and subjects</h2>
+                </div>
+                <div class="grid three">
+                    <article class="tile">
+                        <h3 data-i18n="skill1">Programming &amp; algorithms</h3>
+                        <p data-i18n="C-03">Programming and algorithms: Python, C++, Java and object-oriented programming. I have practiced solving algorithmic problems and developing small applications.</p>
+                        <div class="tags">
+                            <span>Python</span>
+                            <span>C++</span>
+                            <span>Java</span>
+                            <span>OOP</span>
+                        </div>
+                    </article>
+                    <article class="tile">
+                        <h3 data-i18n="skill2">Web &amp; databases</h3>
+                        <p data-i18n="C-04">Web development and databases: HTML, CSS, JavaScript, Angular, Django and SQL. I have also studied Git and networking using Cisco technologies.</p>
+                        <div class="tags">
+                            <span>HTML</span>
+                            <span>CSS</span>
+                            <span>JavaScript</span>
+                            <span>Angular</span>
+                            <span>Django</span>
+                            <span>SQL</span>
+                            <span>Git</span>
+                            <span>Cisco</span>
+                        </div>
+                    </article>
+                    <article class="tile">
+                        <h3 data-i18n="skill3">Machine learning</h3>
+                        <p data-i18n="C-05">Machine learning: data preparation, model training, evaluation and comparison of algorithms. I have explored Docker for packaging models.</p>
+                        <div class="tags">
+                            <span>Python</span>
+                            <span>scikit-learn</span>
+                            <span>NumPy</span>
+                            <span>pandas</span>
+                            <span>Matplotlib</span>
+                            <span>LightGBM</span>
+                            <span>XGBoost</span>
+                            <span>Docker</span>
+                        </div>
+                    </article>
+                </div>
+            </section>
+            <section id="projects" data-section="projects">
+                <div class="section-heading">
+                    <h2 data-i18n="projects">Projects</h2>
+                </div>
+                <div class="grid projects">
+                    <article class="tile">
+                        <h3 data-i18n="p4">Iris &amp; Wine classification</h3>
+                        <p data-i18n="C-10">Trained and evaluated machine learning models using the Iris and Wine datasets.</p>
+                        <div class="tags">
+                            <span>Iris</span>
+                            <span>Wine</span>
+                        </div>
+                    </article>
+                    <article class="tile">
+                        <h3 data-i18n="p5">Diabetes prediction</h3>
+                        <p data-i18n="C-11">Explored class imbalance, model performance metrics and factors associated with diabetes in an academic experiment. This was an academic experiment, not a clinical tool.</p>
+                        <div class="tags">
+                            <span>ML</span>
+                        </div>
+                    </article>
+                    <article class="tile">
+                        <h3 data-i18n="p6">Model comparison</h3>
+                        <p data-i18n="C-12">Studied and compared Linear Regression, Logistic Regression, KNN, Decision Tree, LightGBM and XGBoost.</p>
+                        <div class="tags">
+                            <span>KNN</span>
+                            <span>LightGBM</span>
+                            <span>XGBoost</span>
+                        </div>
+                    </article>
+                    <article class="tile">
+                        <h3 data-i18n="p7">Model deployment</h3>
+                        <p data-i18n="C-13">Containerized machine learning models using Docker and gained practical experience in model deployment.</p>
+                        <div class="tags">
+                            <span>Docker</span>
+                        </div>
+                    </article>
+                    <article class="tile">
+                        <h3 data-i18n="p1">Python applications</h3>
+                        <p data-i18n="C-07">Developed a Snake game, a music player and a clock application to improve my programming skills.</p>
+                        <div class="tags">
+                            <span>Python</span>
+                        </div>
+                    </article>
+                    <article class="tile">
+                        <h3 data-i18n="p2">Algorithms &amp; data structures</h3>
+                        <p data-i18n="C-08">Solved algorithmic problems using Python and C++, focusing on efficient algorithms and data structures.</p>
+                        <div class="tags">
+                            <span>Python</span>
+                            <span>C++</span>
+                        </div>
+                    </article>
+                    <article class="tile">
+                        <h3 data-i18n="p3">Educational website</h3>
+                        <p data-i18n="C-09">Worked on a course platform for teachers and students using Django and Angular.</p>
+                        <div class="tags">
+                            <span>Django</span>
+                            <span>Angular</span>
+                        </div>
+                    </article>
+                </div>
+            </section>
+            <section id="activities" data-section="activities">
+                <div class="section-heading">
+                    <h2 data-i18n="activities">Interests</h2>
+                </div>
+                <p data-i18n="C-06">In my free time, I enjoy learning new things, programming, playing video games, watching films and TV series, hiking in the mountains and listening to music.</p>
+                <div class="gallery-controls">
+                    <button type="button" id="gallery-prev" aria-label="Previous photo" data-label="previous" aria-controls="interest-gallery">&#8592;</button>
+                    <button type="button" id="gallery-next" aria-label="Next photo" data-label="next" aria-controls="interest-gallery">&#8594;</button>
+                </div>
+                <div class="interest-gallery" id="interest-gallery" tabindex="0" role="region" data-label="gallery" aria-label="Interest photos">
+                    <figure>
+                        <img src="images/hiking.jpg" alt="Hiking" data-alt="hiking" width="800" height="500" loading="lazy">
+                        <figcaption data-i18n="hiking">Hiking</figcaption>
+                    </figure>
+                    <figure>
+                        <img src="images/gaming.jpg" alt="Video games" data-alt="gaming" width="800" height="500" loading="lazy">
+                        <figcaption data-i18n="gaming">Video games</figcaption>
+                    </figure>
+                    <figure>
+                        <img src="images/music.jpg" alt="Music" data-alt="music" width="800" height="500" loading="lazy">
+                        <figcaption data-i18n="music">Music</figcaption>
+                    </figure>
+                    <figure>
+                        <img src="images/movies.png" alt="Films and series" data-alt="movies" width="800" height="500" loading="lazy">
+                        <figcaption data-i18n="movies">Films and series</figcaption>
+                    </figure>
+                    <figure>
+                        <img src="images/programming.jpeg" alt="Programming" data-alt="programming" width="800" height="500" loading="lazy">
+                        <figcaption data-i18n="programming">Programming</figcaption>
+                    </figure>
+                </div>
+            </section>
+            <section id="plans" data-section="plans">
+                <div class="section-heading">
+                    <h2 data-i18n="plans">Future plans</h2>
+                </div>
+                <p data-i18n="C-14">I want to build a career in artificial intelligence and data science. I am particularly interested in becoming a Machine Learning Engineer or a Data Scientist and developing practical skills through real-world projects.</p>
+            </section>
+            <section id="contact" data-section="contact">
+                <div class="section-heading">
+                    <h2 data-i18n="contact">Contact</h2>
+                </div>
+                <p data-i18n="C-15">Contact me by university email or visit my GitHub profile.</p>
+                <div class="contact-links">
+                    <a class="outline" href="https://github.com/yersultank"  target="_blank"
+   rel="noopener noreferrer"><span data-i18n="github">View GitHub profile</span> <span aria-hidden="true">↗</span></a>
+                    <a class="outline" href="mailto:ye_kuralbay@kbtu.kz"><span data-i18n="email">Send an email</span></a>
+                </div>
+                <p class="email">ye_kuralbay@kbtu.kz</p>
+            </section>
+            <section id="privacy" data-section="privacy">
+                <div class="section-heading">
+                    <h2 data-i18n="privacy">Privacy</h2>
+                </div>
+                <p data-i18n="C-16">This personal portfolio does not use registration, contact forms or its own visitor tracking. The hosting provider may process technical logs. External services, including GitHub and email providers, have their own privacy practices.</p>
+            </section>
+        </main>
+        <footer>Kuralbay Yersultan · KBTU</footer>
+        <p id="status" role="status"></p>
+    </body>
+</html>
